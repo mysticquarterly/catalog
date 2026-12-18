@@ -3,511 +3,761 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mystic Quarterly · Tulum Studio Archive & Inventory</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <title>The Cenote Collection · Tulum Studio Archive by Amy Blaschke</title>
+  <meta name="description" content="One-of-a-kind natural gemstone necklaces, earrings, and 2027 written astrology reports handcrafted in Tulum by Amy Blaschke." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mysticquarterly.github.io/catalog/" />
+  <meta property="og:title" content="The Cenote Collection · Handcrafted Tulum Jewelry by Amy Blaschke" />
+  <meta property="og:description" content="One-of-a-kind natural gemstone necklaces and earrings handcrafted in Tulum. Made for salt air, cenotes, and everyday wear. Plus 2027 Year-Ahead Written Astrology Reports." />
+  <meta property="og:image" content="https://mysticquarterly.github.io/catalog/cenote-img/hero.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Cenote Collection · Tulum Studio Archive" />
+  <meta name="twitter:description" content="One-of-a-kind natural gemstone jewelry handcrafted in Tulum by Amy Blaschke." />
+  <meta name="twitter:image" content="https://mysticquarterly.github.io/catalog/cenote-img/hero.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <style>
+    :root {
+      --bg: #4A4643;
+      --surface: #33302E;
+      --surface-deep: #282624;
+      --ink: #F5F2EC;
+      --muted: #CFC9BF;
+      --line: rgba(245, 242, 236, 0.14);
+      --accent: #1863A3;
+      --accent-hover: #2279C4;
+      --accent-text: #7CBFF5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #0c0e12;
-      color: #e5e7eb;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
     }
-    .serif-title {
-      font-family: 'Cinzel', serif;
+    .topbar {
+      background: var(--surface-deep);
+      color: #DDD7CD;
+      border-bottom: 1px solid var(--line);
+      text-align: center;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 10px 16px;
     }
-    .gold-gradient {
-      background: linear-gradient(135deg, #f5d061 0%, #e6af2e 50%, #c28800 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
     }
-    .card-hover {
-      transition: all 0.25s ease-in-out;
+    header.hero {
+      padding: 44px 0 36px;
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 36px;
+      align-items: center;
     }
-    .card-hover:hover {
-      transform: translateY(-4px);
-      border-color: rgba(230, 175, 46, 0.5);
-      box-shadow: 0 15px 30px -10px rgba(0, 0, 0, 0.7), 0 0 20px rgba(230, 175, 46, 0.12);
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent-text);
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(36px, 5vw, 56px);
+      font-weight: 500;
+      line-height: 1.06;
+      letter-spacing: -0.015em;
+      margin-bottom: 16px;
+    }
+    .hero-copy p.lead {
+      font-size: 16px;
+      color: var(--muted);
+      margin-bottom: 22px;
+      max-width: 46ch;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .pill {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      font-size: 12px;
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+    .hero-img-wrap {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #4A4643;
+      aspect-ratio: 16 / 10;
+      cursor: zoom-in;
+    }
+    .hero-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 20px 0 28px;
+      border-top: 1px solid var(--line);
+    }
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      color: var(--muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .filter-btn:hover {
+      border-color: var(--ink);
+      color: var(--ink);
+    }
+    .filter-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--surface-deep);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      padding-bottom: 48px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+    }
+    .media {
+      position: relative;
+      aspect-ratio: 4 / 4.3;
+      background: #4A4643;
+      overflow: hidden;
+    }
+    .media img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      cursor: zoom-in;
+    }
+    .view-toggle {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(34, 32, 30, 0.84);
+      color: var(--ink);
+      border: 1px solid rgba(245, 242, 236, 0.22);
+      border-radius: 999px;
+      padding: 5px 11px;
+      font-family: inherit;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+    }
+    .view-toggle:hover {
+      background: rgba(34, 32, 30, 0.96);
+    }
+    .card-body {
+      padding: 18px 18px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .cat-tag {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-text);
+      margin-bottom: 6px;
+    }
+    .title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .title-row h3 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1.18;
+      color: var(--ink);
+    }
+    .price-box {
+      text-align: right;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .price-usd {
+      display: block;
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .price-usd small {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .price-mxn {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 14px;
+      line-height: 1.55;
+    }
+    .specs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 16px;
+    }
+    .spec {
+      background: rgba(245, 242, 236, 0.08);
+      color: var(--muted);
+      font-size: 11px;
+      padding: 4px 9px;
+      border-radius: 6px;
+    }
+    .actions {
+      margin-top: auto;
+      display: flex;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+    .btn-primary {
+      flex: 1;
+      background: var(--accent);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      text-align: center;
+      padding: 10px 12px;
+      border-radius: 10px;
+      transition: background 0.15s ease;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary {
+      background: var(--surface-deep);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 10px 14px;
+      border-radius: 10px;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .btn-secondary:hover { border-color: var(--ink); background: var(--bg); }
+
+    /* 2027 Astrology Feature Block */
+    .astro-band {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 36px 32px;
+      margin: 8px 0 56px;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 28px;
+      align-items: center;
+    }
+    .astro-band h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(28px, 3.5vw, 38px);
+      font-weight: 500;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+    .astro-band p {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .astro-card {
+      background: var(--surface-deep);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .astro-price {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 36px;
+      font-weight: 600;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .astro-meta {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 48px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer a { color: var(--accent-text); text-decoration: none; font-weight: 500; }
+    footer a:hover { text-decoration: underline; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 20, 18, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 999;
+      cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img {
+      max-width: 92vw;
+      max-height: 88vh;
+      border-radius: 12px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.45);
+    }
+    @media (max-width: 960px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      header.hero { grid-template-columns: 1fr; gap: 24px; padding-top: 28px; }
+      .astro-band { grid-template-columns: 1fr; padding: 26px 22px; }
+    }
+    @media (max-width: 620px) {
+      .grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
-<body class="min-h-screen pb-24 selection:bg-amber-500 selection:text-black">
-
-  <!-- Top Announcement Bar -->
-  <div class="bg-gradient-to-r from-amber-950 via-stone-900 to-amber-950 border-b border-amber-800/40 text-amber-200/90 text-xs py-2 px-4 text-center tracking-wider uppercase font-medium">
-    ✨ Tulum Studio Archive Pop-Up · Medical-Grade Stainless Steel & Natural Minerals ✨
+<body>
+  <div class="topbar">
+    Tulum Studio Archive · Handcrafted in Small Batches · Local Pickup &amp; Holiday Delivery
   </div>
 
-  <!-- Header / Hero with Official Logo -->
-  <header class="max-w-4xl mx-auto px-5 pt-8 pb-6 text-center">
-    <div class="flex justify-center mb-5">
-      <div class="bg-stone-900/80 p-3 rounded-2xl border border-stone-800 shadow-2xl backdrop-blur max-w-xs sm:max-w-sm">
-        <img src="images/mq-logo.jpg" alt="Mystic Quarterly Logo" class="h-10 sm:h-12 mx-auto object-contain invert contrast-200 brightness-150" />
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Mini Collection 01 · Tulum</p>
+        <h1>The Cenote Collection</h1>
+        <p class="lead">
+          One-of-a-kind natural gemstone necklaces and earrings handcrafted in Tulum by Amy Blaschke. Made for salt air, cenotes, and everyday wear.
+        </p>
+        <div class="pill-row">
+          <span class="pill">100% Humidity &amp; Cenote Safe</span>
+          <span class="pill">Natural Unfiltered Stones</span>
+          <span class="pill">Tulum Pickup · Venmo · Zelle · Cash</span>
+        </div>
+        <div class="actions" style="border:none; padding-top:0; max-width:360px;">
+          <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20ask%20about%20pieces%20from%20The%20Cenote%20Collection." target="_blank" rel="noopener">Message Amy on WhatsApp</a>
+          <a class="btn-secondary" href="#astrology">2027 Astrology</a>
+        </div>
       </div>
-    </div>
-    
-    <p class="text-stone-400 text-xs sm:text-sm max-w-md mx-auto font-light leading-relaxed">
-      Handcrafted Unisex Talismans, Natural Mineral Strands & Oracular Transmissions by Amy Blaschke.
-    </p>
+      <div class="hero-img-wrap" onclick="openLightbox(this.querySelector('img').src)">
+        <img id="hero-img" alt="The Cenote Collection flatlay with shell" />
+      </div>
+    </header>
 
-    <!-- Quick Badges -->
-    <div class="flex flex-wrap justify-center gap-2 mt-4 text-xs">
-      <span class="bg-stone-900/90 border border-stone-800 text-stone-300 px-3 py-1 rounded-full flex items-center gap-1.5 shadow-sm">
-        <span class="w-2 h-2 rounded-full bg-emerald-400"></span> 100% Zero-Tarnish in Ocean & Cenotes
-      </span>
-      <span class="bg-stone-900/90 border border-stone-800 text-stone-300 px-3 py-1 rounded-full shadow-sm">
-        📍 Vai-Ven Pickup / Tulum Delivery
-      </span>
-      <span class="bg-stone-900/90 border border-stone-800 text-stone-300 px-3 py-1 rounded-full shadow-sm">
-        💳 USD via Venmo · Apple Pay · Cash
-      </span>
-    </div>
-  </header>
+    <nav class="filter-bar" aria-label="Filter collection">
+      <button class="filter-btn active" onclick="filterItems('all', this)">All Pieces (12)</button>
+      <button class="filter-btn" onclick="filterItems('lapis', this)">Lapis &amp; Silver (4)</button>
+      <button class="filter-btn" onclick="filterItems('pebbles', this)">Hand-Knotted Pebbles (5)</button>
+      <button class="filter-btn" onclick="filterItems('celestial', this)">Celestial Labradorite (3)</button>
+    </nav>
 
-  <!-- Filter Tabs -->
-  <div class="max-w-4xl mx-auto px-5 mb-8">
-    <div class="flex overflow-x-auto no-scrollbar gap-2 pb-2 border-b border-stone-800/80 text-sm" id="tab-container">
-      <button onclick="filterCategory('all')" class="tab-btn active px-4 py-2 rounded-full bg-amber-500/20 text-amber-300 border border-amber-500/40 font-medium whitespace-nowrap text-xs">
-        All Pieces & Offerings
-      </button>
-      <button onclick="filterCategory('jewelry')" class="tab-btn px-4 py-2 rounded-full bg-stone-900 text-stone-400 border border-stone-800 hover:text-stone-200 font-medium whitespace-nowrap text-xs">
-        Necklace Inventory (Live Photos)
-      </button>
-      <button onclick="filterCategory('prints')" class="tab-btn px-4 py-2 rounded-full bg-stone-900 text-stone-400 border border-stone-800 hover:text-stone-200 font-medium whitespace-nowrap text-xs">
-        Cards & Prints (Gifty)
-      </button>
-      <button onclick="filterCategory('audio')" class="tab-btn px-4 py-2 rounded-full bg-stone-900 text-stone-400 border border-stone-800 hover:text-stone-200 font-medium whitespace-nowrap text-xs">
-        Astrology Audio Notes
-      </button>
-      <button onclick="filterCategory('services')" class="tab-btn px-4 py-2 rounded-full bg-stone-900 text-stone-400 border border-stone-800 hover:text-stone-200 font-medium whitespace-nowrap text-xs">
-        Repair & Custom Decks
-      </button>
-    </div>
+    <main class="grid" id="catalog-grid">
+      
+      <article class="card" data-cat="lapis">
+        <div class="media">
+          <img id="img-0" data-k1="lapis_set" data-k2="lapis_drop" alt="3-Piece Cenote Lapis & Hematite Set" onclick="openLightbox(this.src)" />
+          <button class="view-toggle" type="button" onclick="toggleImg(0, this)">Detail view</button>
+        </div>
+        <div class="card-body">
+          <p class="cat-tag">Lapis & Silver · Signature Set</p>
+          <div class="title-row">
+            <h3>3-Piece Cenote Lapis & Hematite Set</h3>
+            <div class="price-box">
+              <span class="price-usd">$148 <small>USD</small></span>
+              <span class="price-mxn">2,950 MXN</span>
+            </div>
+          </div>
+          <p class="desc">Complete pre-styled look: Silver Hematite & Kyanite collar layered over the Denim Lapis Y-Lariat, paired with matching Denim Lapis leverback earrings. Save $20 as a set.</p>
+          <div class="specs"><span class="spec">100% Tarnish-Proof Stainless</span><span class="spec">Natural Denim Lapis</span><span class="spec">Ready-to-Layer Set</span></div>
+          <div class="actions">
+            <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20reserve%20the%203-Piece%20Cenote%20Lapis%20%26%20Hematite%20Set%20%28%24148%20USD%29." target="_blank" rel="noopener">Reserve on WhatsApp</a>
+            <a class="btn-secondary" href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">Venmo</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="lapis">
+        <div class="media">
+          <img id="img-1" data-k1="lapis_drop" data-k2="lapis_set" alt="Denim Lapis Y-Lariat Necklace" onclick="openLightbox(this.src)" />
+          <button class="view-toggle" type="button" onclick="toggleImg(1, this)">Detail view</button>
+        </div>
+        <div class="card-body">
+          <p class="cat-tag">Lapis & Silver</p>
+          <div class="title-row">
+            <h3>Denim Lapis Y-Lariat Necklace</h3>
+            <div class="price-box">
+              <span class="price-usd">$68 <small>USD</small></span>
+              <span class="price-mxn">1,350 MXN</span>
+            </div>
+          </div>
+          <p class="desc">Sleek stainless steel box chain dropping into an elongated natural Denim Lapis teardrop with subtle pyrite flecks. Effortless over linen or swimwear.</p>
+          <div class="specs"><span class="spec">Stainless Steel Box Chain</span><span class="spec">Water & Humidity Proof</span><span class="spec">Y-Drop Silhouette</span></div>
+          <div class="actions">
+            <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20reserve%20the%20Denim%20Lapis%20Y-Lariat%20Necklace%20%28%2468%20USD%29." target="_blank" rel="noopener">Reserve on WhatsApp</a>
+            <a class="btn-secondary" href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">Venmo</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="lapis">
+        <div class="media">
+          <img id="img-2" data-k1="lapis_earrings" data-k2="lapis_set" alt="Denim Lapis Leverback Drop Earrings" onclick="openLightbox(this.src)" />
+          <button class="view-toggle" type="button" onclick="toggleImg(2, this)">Detail view</button>
+        </div>
+        <div class="card-body">
+          <p class="cat-tag">Lapis & Silver</p>
+          <div class="title-row">
+            <h3>Denim Lapis Leverback Drop Earrings</h3>
+            <div class="price-box">
+              <span class="price-usd">$42 <small>USD</small></span>
+              <span class="price-mxn">850 MXN</span>
+            </div>
+          </div>
+          <p class="desc">Matched tapered Denim Lapis drops with natural golden pyrite matrix on secure stainless steel leverback clasps—lightweight and travel-proof.</p>
+          <div class="specs"><span class="spec">Secure Leverback Clasps</span><span class="spec">Hypoallergenic Stainless</span><span class="spec">Natural Pyrite Matrix</span></div>
+          <div class="actions">
+            <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20reserve%20the%20Denim%20Lapis%20Leverback%20Drop%20Earrings%20%28%2442%20USD%29." target="_blank" rel="noopener">Reserve on WhatsApp</a>
+            <a class="btn-secondary" href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">Venmo</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="lapis">
+        <div class="media">
+          <img id="img-3" data-k1="lapis_set" data-k2="hero" alt="Silver Hematite & Kyanite Collar" onclick="openLightbox(this.src)" />
+          <button class="view-toggle" type="button" onclick="toggleImg(3, this)">Detail view</button>
+        </div>
+        <div class="card-body">
+          <p class="cat-tag">Lapis & Silver · Unisex</p>
+          <div class="title-row">
+            <h3>Silver Hematite & Kyanite Collar</h3>
+            <div class="price-box">
+              <span class="price-usd">$58 <small>USD</small></span>
+              <span class="price-mxn">1,150 MXN</span>
+            </div>
+          </div>
+          <p class="desc">Cool metallic silver hematite cubes centered with a single vivid blue kyanite bead. Clean, architectural, and effortless worn solo or layered.</p>
+          <div class="specs"><span class="spec">Unisex Fit</span><span class="spec">Metallic Silver Hematite</span><span class="spec">Vivid Blue Kyanite</span></div>
+          <div class="actions">
+            <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20reserve%20the%20Silver%20Hematite%20%26%20Kyanite%20Collar%20%28%2458%20USD%29." target="_blank" rel="noopener">Reserve on WhatsApp</a>
+            <a class="btn-secondary" href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">Venmo</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="pebbles">
+        <div class="media">
+          <img id="img-4" data-k1="kyanite_full" data-k2="kyanite_close" alt="Kyanite, Lapis & Garnet Pebble Collar" onclick="openLightbox(this.src)" />
+          <button class="view-toggle" type="button" onclick="toggleImg(4, this)">Detail view</button>
+        </div>
+        <div class="card-body">
+          <p class="cat-tag">Hand-Knotted · One of a Kind</p>
+          <div class="title-row">
+            <h3>Kyanite, Lapis & Garnet Pebble Collar</h3>
+            <div class="price-box">
+              <span class="price-usd">$72 <small>USD</small></span>
+              <span class="price-mxn">1,450 MXN</span>
+            </div>
+          </div>
+          <p class="desc">Individually hand-knotted raw blue kyanite pebbles accented with deep lapis and three translucent red garnet stones. Finished with a seamless color-matched traditional twist clasp.</p>
+          <div class="specs"><span class="spec">Hand-Knotted Cord</span><span class="spec">Metal-Free Twist Clasp</span><span class="spec">Cenote & Ocean Safe</span></div>
+          <div class="actions">
+            <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20reserve%20the%20Kyanite%2C%20Lapis%20%26%20Garnet%20Pebble%20Collar%20%28%2472%20USD%29." target="_blank" rel="noopener">Reserve on WhatsApp</a>
+            <a class="btn-secondary" href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">Venmo</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="pebbles">
+        <div class="media">
+          <img id="img-5" data-k1="chrysoprase_full" data-k2="stack_pebbles" alt="Chrysoprase Hand-Knotted Pebble Collar" onclick="openLightbox(this.src)" />
+          <button class="view-toggle" type="button" onclick="toggleImg(5, this)">Detail view</button>
+        </div>
+        <div class="card-body">
+          <p class="cat-tag">Hand-Knotted · One of a Kind</p>
+          <div class="title-row">
+            <h3>Chrysoprase Hand-Knotted Pebble Collar</h3>
+            <div class="price-box">
+              <span class="price-usd">$68 <small>USD</small></span>
+              <span class="price-mxn">1,350 MXN</span>
+            </div>
+          </div>
+          <p class="desc">Luminous seafoam-green chrysoprase pebbles individually hand-knotted on matching cord with deep emerald-green accent stones and a seamless traditional twist clasp.</p>
+          <div class="specs"><span class="spec">Natural Chrysoprase</span><span class="spec">Metal-Free Twist Clasp</span><span class="spec">Zero-Tarnish Wear</span></div>
+          <div class="actions">
+            <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20reserve%20the%20Chrysoprase%20Hand-Knotted%20Pebble%20Collar%20%28%2468%20USD%29." target="_blank" rel="noopener">Reserve on WhatsApp</a>
+            <a class="btn-secondary" href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">Venmo</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="pebbles">
+        <div class="media">
+          <img id="img-6" data-k1="lab_and_bracelet" data-k2="stack_pebbles" alt="Labradorite & Turquoise Pebble Collar" onclick="openLightbox(this.src)" />
+          <button class="view-toggle" type="button" onclick="toggleImg(6, this)">Detail view</button>
+        </div>
+        <div class="card-body">
+          <p class="cat-tag">Hand-Knotted · One of a Kind</p>
+          <div class="title-row">
+            <h3>Labradorite & Turquoise Pebble Collar</h3>
+            <div class="price-box">
+              <span class="price-usd">$72 <small>USD</small></span>
+              <span class="price-mxn">1,450 MXN</span>
+            </div>
+          </div>
+          <p class="desc">Smoky iridescent labradorite pebbles catching natural blue-gold flash, punctuated by two vivid turquoise accent beads. Seamless traditional twist clasp.</p>
+          <div class="specs"><span class="spec">Flashy Raw Labradorite</span><span class="spec">Metal-Free Twist Clasp</span><span class="spec">Hypoallergenic</span></div>
+          <div class="actions">
+            <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20reserve%20the%20Labradorite%20%26%20Turquoise%20Pebble%20Collar%20%28%2472%20USD%29." target="_blank" rel="noopener">Reserve on WhatsApp</a>
+            <a class="btn-secondary" href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">Venmo</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="pebbles">
+        <div class="media">
+          <img id="img-7" data-k1="amazonite_solo" data-k2="stack_celestial" alt="Faceted Amazonite Micro-Bead Strand" onclick="openLightbox(this.src)" />
+          <button class="view-toggle" type="button" onclick="toggleImg(7, this)">Detail view</button>
+        </div>
+        <div class="card-body">
+          <p class="cat-tag">Everyday Layering</p>
+          <div class="title-row">
+            <h3>Faceted Amazonite Micro-Bead Strand</h3>
+            <div class="price-box">
+              <span class="price-usd">$48 <small>USD</small></span>
+              <span class="price-mxn">950 MXN</span>
+            </div>
+          </div>
+          <p class="desc">Delicate, sparkling 2mm faceted seafoam amazonite strand with stainless steel lobster clasp. Featherlight on the collarbone and layers beautifully with every piece in the collection.</p>
+          <div class="specs"><span class="spec">Faceted Natural Amazonite</span><span class="spec">Stainless Steel Clasp</span><span class="spec">Everyday Essential</span></div>
+          <div class="actions">
+            <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20reserve%20the%20Faceted%20Amazonite%20Micro-Bead%20Strand%20%28%2448%20USD%29." target="_blank" rel="noopener">Reserve on WhatsApp</a>
+            <a class="btn-secondary" href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">Venmo</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="pebbles">
+        <div class="media">
+          <img id="img-8" data-k1="bracelet_solo" data-k2="lab_and_bracelet" alt="Blue Apatite Pebble Stretch Bracelet" onclick="openLightbox(this.src)" />
+          <button class="view-toggle" type="button" onclick="toggleImg(8, this)">Detail view</button>
+        </div>
+        <div class="card-body">
+          <p class="cat-tag">Easy Gift · No Sizing Hassle</p>
+          <div class="title-row">
+            <h3>Blue Apatite Pebble Stretch Bracelet</h3>
+            <div class="price-box">
+              <span class="price-usd">$35 <small>USD</small></span>
+              <span class="price-mxn">700 MXN</span>
+            </div>
+          </div>
+          <p class="desc">Vibrant ocean-blue raw apatite pebbles on durable stretch cord—an effortless pop of cenote color for wrist stacking or last-minute gifting.</p>
+          <div class="specs"><span class="spec">Natural Blue Apatite</span><span class="spec">One-Size Stretch</span><span class="spec">Water-Friendly</span></div>
+          <div class="actions">
+            <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20reserve%20the%20Blue%20Apatite%20Pebble%20Stretch%20Bracelet%20%28%2435%20USD%29." target="_blank" rel="noopener">Reserve on WhatsApp</a>
+            <a class="btn-secondary" href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">Venmo</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="celestial">
+        <div class="media">
+          <img id="img-9" data-k1="star_full" data-k2="star_close" alt="Carved Labradorite Star & Coastal Seed Beads" onclick="openLightbox(this.src)" />
+          <button class="view-toggle" type="button" onclick="toggleImg(9, this)">Detail view</button>
+        </div>
+        <div class="card-body">
+          <p class="cat-tag">Celestial · Labradorite</p>
+          <div class="title-row">
+            <h3>Carved Labradorite Star & Coastal Seed Beads</h3>
+            <div class="price-box">
+              <span class="price-usd">$52 <small>USD</small></span>
+              <span class="price-mxn">1,050 MXN</span>
+            </div>
+          </div>
+          <p class="desc">Hand-carved iridescent labradorite star with bright aqua flash strung on coastal matte glass seed beads in turquoise, indigo, sage, and bone.</p>
+          <div class="specs"><span class="spec">Aqua-Flash Labradorite</span><span class="spec">Stainless Clasp</span><span class="spec">Coastal Tulum Palette</span></div>
+          <div class="actions">
+            <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20reserve%20the%20Carved%20Labradorite%20Star%20Necklace%20%28%2452%20USD%29." target="_blank" rel="noopener">Reserve on WhatsApp</a>
+            <a class="btn-secondary" href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">Venmo</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="celestial">
+        <div class="media">
+          <img id="img-10" data-k1="moon_full" data-k2="celestial_close" alt="Carved Labradorite Crescent Moon Necklace" onclick="openLightbox(this.src)" />
+          <button class="view-toggle" type="button" onclick="toggleImg(10, this)">Detail view</button>
+        </div>
+        <div class="card-body">
+          <p class="cat-tag">Celestial · Labradorite</p>
+          <div class="title-row">
+            <h3>Carved Labradorite Crescent Moon Necklace</h3>
+            <div class="price-box">
+              <span class="price-usd">$54 <small>USD</small></span>
+              <span class="price-mxn">1,080 MXN</span>
+            </div>
+          </div>
+          <p class="desc">Faceted smoky labradorite crescent moon centerpiece on coastal matte seed beads in deep indigo, seafoam, and palm green. Pairs effortlessly with the Star or Amazonite strand.</p>
+          <div class="specs"><span class="spec">Faceted Labradorite Moon</span><span class="spec">Stainless Clasp</span><span class="spec">Gift-Ready</span></div>
+          <div class="actions">
+            <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20reserve%20the%20Carved%20Labradorite%20Crescent%20Moon%20Necklace%20%28%2454%20USD%29." target="_blank" rel="noopener">Reserve on WhatsApp</a>
+            <a class="btn-secondary" href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">Venmo</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="celestial">
+        <div class="media">
+          <img id="img-11" data-k1="long_point_solo" data-k2="celestial_close" alt="Long Labradorite Raw Point Seed-Bead Necklace" onclick="openLightbox(this.src)" />
+          <button class="view-toggle" type="button" onclick="toggleImg(11, this)">Detail view</button>
+        </div>
+        <div class="card-body">
+          <p class="cat-tag">Celestial · Long Layering</p>
+          <div class="title-row">
+            <h3>Long Labradorite Raw Point Seed-Bead Necklace</h3>
+            <div class="price-box">
+              <span class="price-usd">$64 <small>USD</small></span>
+              <span class="price-mxn">1,280 MXN</span>
+            </div>
+          </div>
+          <p class="desc">Elongated coastal seed-bead strand anchored by a substantial carved labradorite crystal point. Designed to drape below shorter collars for an effortless resort stack.</p>
+          <div class="specs"><span class="spec">Long Layering Length</span><span class="spec">Carved Labradorite Point</span><span class="spec">Stainless Clasp</span></div>
+          <div class="actions">
+            <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20reserve%20the%20Long%20Labradorite%20Raw%20Point%20Necklace%20%28%2464%20USD%29." target="_blank" rel="noopener">Reserve on WhatsApp</a>
+            <a class="btn-secondary" href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">Venmo</a>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <section class="astro-band" id="astrology" aria-labelledby="astro-title">
+      <div>
+        <p class="eyebrow">Holiday Offering · Async &amp; Personalized</p>
+        <h2 id="astro-title">2027 Year-Ahead Written Astrology Report</h2>
+        <p>
+          A bespoke, deeply personal written guide to your 2027 themes, Solar Return, and major transit windows—crafted by Amy using exact astronomical ephemeris calculations and Array Astrology cosmology.
+        </p>
+        <div class="specs" style="margin-bottom:0;">
+          <span class="spec">Delivered as PDF in 24 Hours</span>
+          <span class="spec">No Live Call Needed</span>
+          <span class="spec">Easy Last-Minute Gift</span>
+        </div>
+      </div>
+      <div class="astro-card">
+        <div class="astro-price">$55 <span style="font-size:16px; font-weight:400; color:var(--muted);">USD</span></div>
+        <p class="astro-meta">~1,100 MXN · Send birth date, exact time &amp; city</p>
+        <div class="actions" style="border:none; padding-top:0;">
+          <a class="btn-primary" href="https://wa.me/12068169316?text=Hi%20Amy%21%20I%27d%20love%20to%20order%20a%202027%20Year-Ahead%20Written%20Astrology%20Report%20%28%2455%20USD%29.%20Here%20is%20my%20birth%20date%2C%20time%2C%20and%20city%3A" target="_blank" rel="noopener">Order on WhatsApp</a>
+          <a class="btn-secondary" href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">Venmo</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p style="margin-bottom:6px; color:var(--ink); font-weight:500;">Amy Blaschke · Tulum Studio Archive</p>
+      <p>
+        WhatsApp: <a href="https://wa.me/12068169316" target="_blank" rel="noopener">+1 (206) 816-9316</a> ·
+        Venmo: <a href="https://venmo.com/amyblaschke" target="_blank" rel="noopener">@amyblaschke</a> ·
+        Zelle &amp; local Tulum cash pickup available
+      </p>
+    </footer>
   </div>
 
-  <!-- Catalog Grid -->
-  <main class="max-w-4xl mx-auto px-5">
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6" id="product-grid">
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightbox-img" src="" alt="" />
+  </div>
 
-      <!-- ITEM N130: Mojo Rising Signature -->
-      <div class="product-card jewelry bg-stone-900/90 border border-stone-800 rounded-2xl overflow-hidden card-hover flex flex-col justify-between">
-        <div class="relative aspect-square bg-stone-950 overflow-hidden group">
-          <img src="images/IMG_1563.JPG" alt="Mojo Rising Blood & Bone" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
-          <div class="absolute top-3 left-3 bg-stone-950/80 backdrop-blur border border-amber-500/30 text-amber-300 text-[10px] font-mono px-2.5 py-1 rounded-md uppercase font-semibold">
-            SKU #N130 · Signature
-          </div>
-          <div class="absolute top-3 right-3 bg-stone-950/80 backdrop-blur border border-stone-800 text-amber-400 serif-title text-base font-bold px-2.5 py-1 rounded-md">
-            $85 USD
-          </div>
-        </div>
-        <div class="p-5 flex-1 flex flex-col justify-between">
-          <div>
-            <h3 class="serif-title text-base font-semibold text-stone-100 mb-1">Mojo Rising Signature Collar</h3>
-            <p class="text-stone-400 text-xs leading-relaxed mb-3">
-              Native American bone pipe, gunmetal hematite, black onyx, and raw red coral with stainless steel micro-spacers and lobster clasp. 1960s California beach talisman aesthetic.
-            </p>
-            <div class="flex flex-wrap gap-1.5 mb-4 text-[10px] text-stone-400">
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Bone & Coral</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Stainless Steel Clasp</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Unisex / Tarnish-Proof</span>
-            </div>
-          </div>
-          <div class="pt-3 border-t border-stone-800/80 flex gap-2">
-            <a href="https://wa.me/?text=Hi%20Amy!%20I'd%20love%20to%20reserve%20Item%20%23N130%20(Mojo%20Rising%20Signature%20Collar%20-%20$85)." target="_blank" class="flex-1 bg-amber-500 hover:bg-amber-400 text-stone-950 font-semibold text-xs py-2.5 rounded-xl text-center transition">
-              Reserve via WhatsApp
-            </a>
-            <a href="https://venmo.com/amyblaschke" target="_blank" class="px-3 bg-stone-800 hover:bg-stone-700 text-stone-300 text-xs py-2.5 rounded-xl text-center transition font-medium">
-              Venmo
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- ITEM N104: Red Coral & Bone Pipe Collar -->
-      <div class="product-card jewelry bg-stone-900/90 border border-stone-800 rounded-2xl overflow-hidden card-hover flex flex-col justify-between">
-        <div class="relative aspect-square bg-stone-950 overflow-hidden group">
-          <img src="images/IMG_4120.jpeg" alt="Red Coral and Bone Pipe Collar" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
-          <div class="absolute top-3 left-3 bg-stone-950/80 backdrop-blur border border-amber-500/30 text-amber-300 text-[10px] font-mono px-2.5 py-1 rounded-md uppercase font-semibold">
-            SKU #N104
-          </div>
-          <div class="absolute top-3 right-3 bg-stone-950/80 backdrop-blur border border-stone-800 text-amber-400 serif-title text-base font-bold px-2.5 py-1 rounded-md">
-            $68 USD
-          </div>
-        </div>
-        <div class="p-5 flex-1 flex flex-col justify-between">
-          <div>
-            <h3 class="serif-title text-base font-semibold text-stone-100 mb-1">Blood Coral & White Bone Pipe</h3>
-            <p class="text-stone-400 text-xs leading-relaxed mb-3">
-              Rich scarlet red coral cylinder beads punctuated with crisp white bone pipe beads and a focal center bone bead. Minimalist, bold, and grounding.
-            </p>
-            <div class="flex flex-wrap gap-1.5 mb-4 text-[10px] text-stone-400">
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Red Coral</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">White Bone</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Root Chakra Energy</span>
-            </div>
-          </div>
-          <div class="pt-3 border-t border-stone-800/80 flex gap-2">
-            <a href="https://wa.me/?text=Hi%20Amy!%20I'd%20love%20to%20reserve%20Item%20%23N104%20(Blood%20Coral%20%26%20Bone%20Pipe%20-$68)." target="_blank" class="flex-1 bg-amber-500 hover:bg-amber-400 text-stone-950 font-semibold text-xs py-2.5 rounded-xl text-center transition">
-              Reserve via WhatsApp
-            </a>
-            <a href="https://venmo.com/amyblaschke" target="_blank" class="px-3 bg-stone-800 hover:bg-stone-700 text-stone-300 text-xs py-2.5 rounded-xl text-center transition font-medium">
-              Venmo
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- ITEM N106: Hematite Heishi Discs with Red Coral -->
-      <div class="product-card jewelry bg-stone-900/90 border border-stone-800 rounded-2xl overflow-hidden card-hover flex flex-col justify-between">
-        <div class="relative aspect-square bg-stone-950 overflow-hidden group">
-          <img src="images/IMG_4146.jpeg" alt="Gunmetal Hematite Heishi Discs with Red Coral" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
-          <div class="absolute top-3 left-3 bg-stone-950/80 backdrop-blur border border-amber-500/30 text-amber-300 text-[10px] font-mono px-2.5 py-1 rounded-md uppercase font-semibold">
-            SKU #N106
-          </div>
-          <div class="absolute top-3 right-3 bg-stone-950/80 backdrop-blur border border-stone-800 text-amber-400 serif-title text-base font-bold px-2.5 py-1 rounded-md">
-            $65 USD
-          </div>
-        </div>
-        <div class="p-5 flex-1 flex flex-col justify-between">
-          <div>
-            <h3 class="serif-title text-base font-semibold text-stone-100 mb-1">Gunmetal Hematite & Red Coral</h3>
-            <p class="text-stone-400 text-xs leading-relaxed mb-3">
-              Silky gunmetal hematite flat heishi discs creating an unbroken, fluid line of metallic drape with dual red coral bar accents. Heavy, cold, and grounding to the touch.
-            </p>
-            <div class="flex flex-wrap gap-1.5 mb-4 text-[10px] text-stone-400">
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Pure Hematite Heishi</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Red Coral</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Fluid Drape</span>
-            </div>
-          </div>
-          <div class="pt-3 border-t border-stone-800/80 flex gap-2">
-            <a href="https://wa.me/?text=Hi%20Amy!%20I'd%20love%20to%20reserve%20Item%20%23N106%20(Gunmetal%20Hematite%20%26%20Red%20Coral%20-$65)." target="_blank" class="flex-1 bg-amber-500 hover:bg-amber-400 text-stone-950 font-semibold text-xs py-2.5 rounded-xl text-center transition">
-              Reserve via WhatsApp
-            </a>
-            <a href="https://venmo.com/amyblaschke" target="_blank" class="px-3 bg-stone-800 hover:bg-stone-700 text-stone-300 text-xs py-2.5 rounded-xl text-center transition font-medium">
-              Venmo
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- ITEM N107: Hematite Heishi with Banded Malachite -->
-      <div class="product-card jewelry bg-stone-900/90 border border-stone-800 rounded-2xl overflow-hidden card-hover flex flex-col justify-between">
-        <div class="relative aspect-square bg-stone-950 overflow-hidden group">
-          <img src="images/IMG_4198.jpeg" alt="Hematite Heishi with Banded Malachite" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
-          <div class="absolute top-3 left-3 bg-stone-950/80 backdrop-blur border border-amber-500/30 text-amber-300 text-[10px] font-mono px-2.5 py-1 rounded-md uppercase font-semibold">
-            SKU #N107
-          </div>
-          <div class="absolute top-3 right-3 bg-stone-950/80 backdrop-blur border border-stone-800 text-amber-400 serif-title text-base font-bold px-2.5 py-1 rounded-md">
-            $72 USD
-          </div>
-        </div>
-        <div class="p-5 flex-1 flex flex-col justify-between">
-          <div>
-            <h3 class="serif-title text-base font-semibold text-stone-100 mb-1">Hematite & Banded Malachite Strand</h3>
-            <p class="text-stone-400 text-xs leading-relaxed mb-3">
-              Dense gunmetal hematite discs framed with genuine rich emerald-banded Malachite stones. Designed with an elongated drape and stainless steel lobster finish.
-            </p>
-            <div class="flex flex-wrap gap-1.5 mb-4 text-[10px] text-stone-400">
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Natural Malachite</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Heart Shielding</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Dense Metallic Hand</span>
-            </div>
-          </div>
-          <div class="pt-3 border-t border-stone-800/80 flex gap-2">
-            <a href="https://wa.me/?text=Hi%20Amy!%20I'd%20love%20to%20reserve%20Item%20%23N107%20(Hematite%20%26%20Banded%20Malachite%20-$72)." target="_blank" class="flex-1 bg-amber-500 hover:bg-amber-400 text-stone-950 font-semibold text-xs py-2.5 rounded-xl text-center transition">
-              Reserve via WhatsApp
-            </a>
-            <a href="https://venmo.com/amyblaschke" target="_blank" class="px-3 bg-stone-800 hover:bg-stone-700 text-stone-300 text-xs py-2.5 rounded-xl text-center transition font-medium">
-              Venmo
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- ITEM N108: Asymmetrical Mojo Rising Malachite -->
-      <div class="product-card jewelry bg-stone-900/90 border border-stone-800 rounded-2xl overflow-hidden card-hover flex flex-col justify-between">
-        <div class="relative aspect-square bg-stone-950 overflow-hidden group">
-          <img src="images/IMG_4209.jpeg" alt="Asymmetrical Mojo Rising Malachite" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
-          <div class="absolute top-3 left-3 bg-stone-950/80 backdrop-blur border border-amber-500/30 text-amber-300 text-[10px] font-mono px-2.5 py-1 rounded-md uppercase font-semibold">
-            SKU #N108 · Collector
-          </div>
-          <div class="absolute top-3 right-3 bg-stone-950/80 backdrop-blur border border-stone-800 text-amber-400 serif-title text-base font-bold px-2.5 py-1 rounded-md">
-            $78 USD
-          </div>
-        </div>
-        <div class="p-5 flex-1 flex flex-col justify-between">
-          <div>
-            <h3 class="serif-title text-base font-semibold text-stone-100 mb-1">Mojo Malachite & Bone Pipe</h3>
-            <p class="text-stone-400 text-xs leading-relaxed mb-3">
-              Asymmetrical talisman combining emerald banded malachite, Native American bone pipe, hematite, and black onyx beads. An artisan showpiece with dynamic sacred rhythm.
-            </p>
-            <div class="flex flex-wrap gap-1.5 mb-4 text-[10px] text-stone-400">
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Asymmetric Cadence</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Malachite & Bone</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">One-of-a-Kind</span>
-            </div>
-          </div>
-          <div class="pt-3 border-t border-stone-800/80 flex gap-2">
-            <a href="https://wa.me/?text=Hi%20Amy!%20I'd%20love%20to%20reserve%20Item%20%23N108%20(Mojo%20Malachite%20%26%20Bone%20Pipe%20-$78)." target="_blank" class="flex-1 bg-amber-500 hover:bg-amber-400 text-stone-950 font-semibold text-xs py-2.5 rounded-xl text-center transition">
-              Reserve via WhatsApp
-            </a>
-            <a href="https://venmo.com/amyblaschke" target="_blank" class="px-3 bg-stone-800 hover:bg-stone-700 text-stone-300 text-xs py-2.5 rounded-xl text-center transition font-medium">
-              Venmo
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- ITEM N120: Micro-Faceted Pyrite -->
-      <div class="product-card jewelry bg-stone-900/90 border border-stone-800 rounded-2xl overflow-hidden card-hover flex flex-col justify-between">
-        <div class="relative aspect-square bg-stone-950 overflow-hidden group">
-          <img src="images/IMG_4504.jpeg" alt="Micro-Faceted Pyrite and Metallic Heishi" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
-          <div class="absolute top-3 left-3 bg-stone-950/80 backdrop-blur border border-amber-500/30 text-amber-300 text-[10px] font-mono px-2.5 py-1 rounded-md uppercase font-semibold">
-            SKU #N120
-          </div>
-          <div class="absolute top-3 right-3 bg-stone-950/80 backdrop-blur border border-stone-800 text-amber-400 serif-title text-base font-bold px-2.5 py-1 rounded-md">
-            $58 USD
-          </div>
-        </div>
-        <div class="p-5 flex-1 flex flex-col justify-between">
-          <div>
-            <h3 class="serif-title text-base font-semibold text-stone-100 mb-1">Micro-Faceted Pyrite & Steel Heishi</h3>
-            <p class="text-stone-400 text-xs leading-relaxed mb-3">
-              Delicate micro-faceted natural golden pyrite beads catching sunlight with a rhythmic transition into silver and gunmetal stainless steel cylinders.
-            </p>
-            <div class="flex flex-wrap gap-1.5 mb-4 text-[10px] text-stone-400">
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Faceted Golden Pyrite</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Subtle Shimmer</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Solar Plexus Power</span>
-            </div>
-          </div>
-          <div class="pt-3 border-t border-stone-800/80 flex gap-2">
-            <a href="https://wa.me/?text=Hi%20Amy!%20I'd%20love%20to%20reserve%20Item%20%23N120%20(Micro-Faceted%20Pyrite%20-$58)." target="_blank" class="flex-1 bg-amber-500 hover:bg-amber-400 text-stone-950 font-semibold text-xs py-2.5 rounded-xl text-center transition">
-              Reserve via WhatsApp
-            </a>
-            <a href="https://venmo.com/amyblaschke" target="_blank" class="px-3 bg-stone-800 hover:bg-stone-700 text-stone-300 text-xs py-2.5 rounded-xl text-center transition font-medium">
-              Venmo
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- ITEM N121: Metallic Heishi Rhythm -->
-      <div class="product-card jewelry bg-stone-900/90 border border-stone-800 rounded-2xl overflow-hidden card-hover flex flex-col justify-between">
-        <div class="relative aspect-square bg-stone-950 overflow-hidden group">
-          <img src="images/IMG_4519.jpeg" alt="Metallic Heishi Rhythm" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
-          <div class="absolute top-3 left-3 bg-stone-950/80 backdrop-blur border border-amber-500/30 text-amber-300 text-[10px] font-mono px-2.5 py-1 rounded-md uppercase font-semibold">
-            SKU #N121
-          </div>
-          <div class="absolute top-3 right-3 bg-stone-950/80 backdrop-blur border border-stone-800 text-amber-400 serif-title text-base font-bold px-2.5 py-1 rounded-md">
-            $62 USD
-          </div>
-        </div>
-        <div class="p-5 flex-1 flex flex-col justify-between">
-          <div>
-            <h3 class="serif-title text-base font-semibold text-stone-100 mb-1">Tri-Tone Metallic Heishi Rhythm</h3>
-            <p class="text-stone-400 text-xs leading-relaxed mb-3">
-              Meticulous sequence of gunmetal hematite, bright silver steel, warm brass gold, and jet-black onyx cylinders. Sleek, industrial-minimalist, and perfectly unisex.
-            </p>
-            <div class="flex flex-wrap gap-1.5 mb-4 text-[10px] text-stone-400">
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Tri-Tone Metals</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Hematite & Onyx</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Unisex Everyday</span>
-            </div>
-          </div>
-          <div class="pt-3 border-t border-stone-800/80 flex gap-2">
-            <a href="https://wa.me/?text=Hi%20Amy!%20I'd%20love%20to%20reserve%20Item%20%23N121%20(Tri-Tone%20Metallic%20Heishi%20-$62)." target="_blank" class="flex-1 bg-amber-500 hover:bg-amber-400 text-stone-950 font-semibold text-xs py-2.5 rounded-xl text-center transition">
-              Reserve via WhatsApp
-            </a>
-            <a href="https://venmo.com/amyblaschke" target="_blank" class="px-3 bg-stone-800 hover:bg-stone-700 text-stone-300 text-xs py-2.5 rounded-xl text-center transition font-medium">
-              Venmo
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- ITEM N127: Multi-Gem Bar -->
-      <div class="product-card jewelry bg-stone-900/90 border border-stone-800 rounded-2xl overflow-hidden card-hover flex flex-col justify-between">
-        <div class="relative aspect-square bg-stone-950 overflow-hidden group">
-          <img src="images/IMG_4751.jpeg" alt="Multi-Gem Bar Strand" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
-          <div class="absolute top-3 left-3 bg-stone-950/80 backdrop-blur border border-amber-500/30 text-amber-300 text-[10px] font-mono px-2.5 py-1 rounded-md uppercase font-semibold">
-            SKU #N127
-          </div>
-          <div class="absolute top-3 right-3 bg-stone-950/80 backdrop-blur border border-stone-800 text-amber-400 serif-title text-base font-bold px-2.5 py-1 rounded-md">
-            $75 USD
-          </div>
-        </div>
-        <div class="p-5 flex-1 flex flex-col justify-between">
-          <div>
-            <h3 class="serif-title text-base font-semibold text-stone-100 mb-1">Elemental Multi-Gem Energy Bar</h3>
-            <p class="text-stone-400 text-xs leading-relaxed mb-3">
-              Gunmetal hematite foundation carrying a focused color spectrum bar: scarlet red coral, banded green malachite, deep purple amethyst, and black onyx beads.
-            </p>
-            <div class="flex flex-wrap gap-1.5 mb-4 text-[10px] text-stone-400">
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Coral · Malachite · Amethyst</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Chakra Alignment</span>
-              <span class="bg-stone-800 px-2 py-0.5 rounded">Statement Minimalist</span>
-            </div>
-          </div>
-          <div class="pt-3 border-t border-stone-800/80 flex gap-2">
-            <a href="https://wa.me/?text=Hi%20Amy!%20I'd%20love%20to%20reserve%20Item%20%23N127%20(Elemental%20Multi-Gem%20Bar%20-$75)." target="_blank" class="flex-1 bg-amber-500 hover:bg-amber-400 text-stone-950 font-semibold text-xs py-2.5 rounded-xl text-center transition">
-              Reserve via WhatsApp
-            </a>
-            <a href="https://venmo.com/amyblaschke" target="_blank" class="px-3 bg-stone-800 hover:bg-stone-700 text-stone-300 text-xs py-2.5 rounded-xl text-center transition font-medium">
-              Venmo
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- ITEM 9: Gifty Art Cards & Small Prints -->
-      <div class="product-card prints bg-stone-900/90 border border-stone-800 rounded-2xl p-5 card-hover flex flex-col justify-between">
-        <div>
-          <div class="flex justify-between items-start mb-2">
-            <span class="text-xs font-semibold tracking-widest text-amber-400 uppercase bg-amber-950/60 px-2.5 py-0.5 rounded border border-amber-800/50">
-              Perfect Gift
-            </span>
-            <span class="serif-title text-xl font-bold text-amber-300">$12 – $35 USD</span>
-          </div>
-          <h3 class="serif-title text-lg font-semibold text-stone-100 mb-1">Cosmic Art Cards & Archival Prints</h3>
-          <p class="text-stone-400 text-xs leading-relaxed mb-3">
-            Original drawings by Amy Blaschke including Solar Scarab, Peacock Rising, and Zodiac Moon Guides. Available as greeting cards, ritual journals, or matted 5x7 prints.
-          </p>
-          <div class="flex flex-wrap gap-1.5 mb-4 text-[11px] text-stone-400">
-            <span class="bg-stone-800 px-2 py-0.5 rounded">Cards: $12</span>
-            <span class="bg-stone-800 px-2 py-0.5 rounded">Ritual Journals: $28</span>
-            <span class="bg-stone-800 px-2 py-0.5 rounded">Packable for travel</span>
-          </div>
-        </div>
-        <div class="pt-3 border-t border-stone-800/80 flex gap-2">
-          <a href="https://wa.me/?text=Hi%20Amy!%20I'd%20love%20to%20see%20the%20available%20Cosmic%20Cards%20and%20Art%20Prints." target="_blank" class="flex-1 bg-amber-500 hover:bg-amber-400 text-stone-950 font-semibold text-xs py-2.5 rounded-xl text-center transition">
-            Inquire via WhatsApp
-          </a>
-          <a href="https://venmo.com/amyblaschke" target="_blank" class="px-3 bg-stone-800 hover:bg-stone-700 text-stone-300 text-xs py-2.5 rounded-xl text-center transition font-medium">
-            Venmo
-          </a>
-        </div>
-      </div>
-
-      <!-- ITEM 10: 12-Min Audio Transit Note -->
-      <div class="product-card audio bg-stone-900/90 border border-stone-800 rounded-2xl p-5 card-hover flex flex-col justify-between">
-        <div>
-          <div class="flex justify-between items-start mb-2">
-            <span class="text-xs font-semibold tracking-widest text-purple-400 uppercase bg-purple-950/60 px-2.5 py-0.5 rounded border border-purple-800/50">
-              Async Reading
-            </span>
-            <span class="serif-title text-xl font-bold text-amber-300">$45 USD</span>
-          </div>
-          <h3 class="serif-title text-lg font-semibold text-stone-100 mb-1">12-Min Audio Transit Transmission</h3>
-          <p class="text-stone-400 text-xs leading-relaxed mb-3">
-            A personalized, high-fidelity voice memo directly to your WhatsApp. Amy unpacks your current transits, nodal themes, and cycle integrations using Array Astrology cosmology.
-          </p>
-          <div class="flex flex-wrap gap-1.5 mb-4 text-[11px] text-stone-400">
-            <span class="bg-stone-800 px-2 py-0.5 rounded">Zero-Zoom Masking</span>
-            <span class="bg-stone-800 px-2 py-0.5 rounded">Delivered in 24h</span>
-            <span class="bg-stone-800 px-2 py-0.5 rounded">Array Cosmology</span>
-          </div>
-        </div>
-        <div class="pt-3 border-t border-stone-800/80 flex gap-2">
-          <a href="https://wa.me/?text=Hi%20Amy!%20I'd%20love%20to%20order%20a%2012-Min%20Audio%20Transit%20Transmission%20($45).%20Here%20is%20my%20birth%20info:" target="_blank" class="flex-1 bg-amber-500 hover:bg-amber-400 text-stone-950 font-semibold text-xs py-2.5 rounded-xl text-center transition">
-            Order on WhatsApp
-          </a>
-          <a href="https://venmo.com/amyblaschke" target="_blank" class="px-3 bg-stone-800 hover:bg-stone-700 text-stone-300 text-xs py-2.5 rounded-xl text-center transition font-medium">
-            Venmo
-          </a>
-        </div>
-      </div>
-
-      <!-- ITEM 11: Tulum Jewelry Repair -->
-      <div class="product-card services bg-stone-900/90 border border-stone-800 rounded-2xl p-5 card-hover flex flex-col justify-between">
-        <div>
-          <div class="flex justify-between items-start mb-2">
-            <span class="text-xs font-semibold tracking-widest text-emerald-400 uppercase bg-emerald-950/60 px-2.5 py-0.5 rounded border border-emerald-800/50">
-              Local Service
-            </span>
-            <span class="serif-title text-xl font-bold text-amber-300">$20 – $40 USD</span>
-          </div>
-          <h3 class="serif-title text-lg font-semibold text-stone-100 mb-1">Artisan Jewelry Repair & Resetting</h3>
-          <p class="text-stone-400 text-xs leading-relaxed mb-3">
-            Broke your favorite crystal necklace, mala, or beach cord? High-trust cold repairs, professional restringing, wire-wrapping, and heavy-duty stainless steel clasp replacements.
-          </p>
-          <div class="flex flex-wrap gap-1.5 mb-4 text-[11px] text-stone-400">
-            <span class="bg-stone-800 px-2 py-0.5 rounded">Drop off at Vai-Ven</span>
-            <span class="bg-stone-800 px-2 py-0.5 rounded">48-Hr Turnaround</span>
-            <span class="bg-stone-800 px-2 py-0.5 rounded">No Soldering</span>
-          </div>
-        </div>
-        <div class="pt-3 border-t border-stone-800/80 flex gap-2">
-          <a href="https://wa.me/?text=Hi%20Amy!%20I%20have%20a%20jewelry%20piece%20I'd%20love%20to%20get%20repaired%20in%20Tulum." target="_blank" class="flex-1 bg-amber-500 hover:bg-amber-400 text-stone-950 font-semibold text-xs py-2.5 rounded-xl text-center transition">
-            Book Repair via WhatsApp
-          </a>
-        </div>
-      </div>
-
-      <!-- ITEM 12: Bespoke Retreat Oracle Decks -->
-      <div class="product-card services bg-stone-900/90 border border-stone-800 rounded-2xl p-5 card-hover flex flex-col justify-between">
-        <div>
-          <div class="flex justify-between items-start mb-2">
-            <span class="text-xs font-semibold tracking-widest text-amber-400 uppercase bg-amber-950/60 px-2.5 py-0.5 rounded border border-amber-800/50">
-              Bespoke Agency
-            </span>
-            <span class="serif-title text-xl font-bold text-amber-300">From $850 USD</span>
-          </div>
-          <h3 class="serif-title text-lg font-semibold text-stone-100 mb-1">Custom Oracle Decks & Retreat Merch</h3>
-          <p class="text-stone-400 text-xs leading-relaxed mb-3">
-            For retreat leaders, healers, and yoga trainers. Turn your methodology into a bespoke 36-card print-on-demand oracle deck and digital companion kiosk that ships directly to attendees' homes.
-          </p>
-          <div class="flex flex-wrap gap-1.5 mb-4 text-[11px] text-stone-400">
-            <span class="bg-stone-800 px-2 py-0.5 rounded">Full POD Setup</span>
-            <span class="bg-stone-800 px-2 py-0.5 rounded">No Inventory Risk</span>
-            <span class="bg-stone-800 px-2 py-0.5 rounded">AI Companion Included</span>
-          </div>
-        </div>
-        <div class="pt-3 border-t border-stone-800/80 flex gap-2">
-          <a href="https://wa.me/?text=Hi%20Amy!%20I'd%20love%20to%20discuss%20designing%20a%20custom%20oracle%20deck%20or%20retreat%20merch%20setup." target="_blank" class="flex-1 bg-amber-500 hover:bg-amber-400 text-stone-950 font-semibold text-xs py-2.5 rounded-xl text-center transition">
-            Inquire for Retreat
-          </a>
-        </div>
-      </div>
-
-    </div>
-  </main>
-
-  <!-- Sticky Footer / Contact Bar -->
-  <footer class="max-w-4xl mx-auto px-5 mt-16 pt-8 border-t border-stone-800/80 text-center text-xs text-stone-500">
-    <p class="mb-2">
-      <span class="text-stone-300 font-medium">Mystic Quarterly Studio</span> · Amy Blaschke · Tulum, Quintana Roo
-    </p>
-    <p class="text-stone-500 mb-4">
-      Direct US Bank Deposits via Venmo <span class="text-amber-400">@amyblaschke</span> · Apple Pay · Zelle · Cash accepted in town.
-    </p>
-    <div class="flex justify-center gap-4 text-amber-400/80">
-      <a href="https://wa.me/" class="hover:underline">WhatsApp Direct</a> ·
-      <a href="https://pinterest.com/mysticquarterly" target="_blank" class="hover:underline">Pinterest Archive</a> ·
-      <a href="https://venmo.com/amyblaschke" target="_blank" class="hover:underline">Venmo (@amyblaschke)</a>
-    </div>
-  </footer>
-
-  <!-- Filter Script -->
   <script>
-    function filterCategory(category) {
-      document.querySelectorAll('.tab-btn').forEach(btn => {
-        btn.classList.remove('bg-amber-500/20', 'text-amber-300', 'border-amber-500/40');
-        btn.classList.add('bg-stone-900', 'text-stone-400', 'border-stone-800');
+    const IMAGES = {
+  "hero": "cenote-img/hero.jpg",
+  "lapis_set": "cenote-img/lapis_set.jpg",
+  "lapis_drop": "cenote-img/lapis_drop.jpg",
+  "lapis_earrings": "cenote-img/lapis_earrings.jpg",
+  "kyanite_full": "cenote-img/kyanite_full.jpg",
+  "kyanite_close": "cenote-img/kyanite_close.jpg",
+  "star_full": "cenote-img/star_full.jpg",
+  "star_close": "cenote-img/star_close.jpg",
+  "stack_pebbles": "cenote-img/stack_pebbles.jpg",
+  "stack_celestial": "cenote-img/stack_celestial.jpg",
+  "chrysoprase_full": "cenote-img/chrysoprase_full.jpg",
+  "pebble_flatlay": "cenote-img/pebble_flatlay.jpg",
+  "lab_and_bracelet": "cenote-img/lab_and_bracelet.jpg",
+  "bracelet_solo": "cenote-img/bracelet_solo.jpg",
+  "amazonite_solo": "cenote-img/amazonite_solo.jpg",
+  "long_point_solo": "cenote-img/long_point_solo.jpg",
+  "celestial_flatlay": "cenote-img/celestial_flatlay.jpg",
+  "celestial_close": "cenote-img/celestial_close.jpg",
+  "moon_full": "cenote-img/moon_full.jpg"
+};
+    document.getElementById('hero-img').src = IMAGES.hero;
+    document.querySelectorAll('#catalog-grid img[data-k1]').forEach(img => {
+      img.src = IMAGES[img.dataset.k1];
+    });
+    function filterItems(cat, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('#catalog-grid .card').forEach(card => {
+        card.style.display = (cat === 'all' || card.dataset.cat === cat) ? 'flex' : 'none';
       });
-      event.target.classList.add('bg-amber-500/20', 'text-amber-300', 'border-amber-500/40');
-      event.target.classList.remove('bg-stone-900', 'text-stone-400', 'border-stone-800');
-
-      const cards = document.querySelectorAll('.product-card');
-      cards.forEach(card => {
-        if (category === 'all' || card.classList.contains(category)) {
-          card.style.display = 'flex';
-        } else {
-          card.style.display = 'none';
-        }
-      });
+    }
+    function toggleImg(idx, btn) {
+      const img = document.getElementById('img-' + idx);
+      if (img.dataset.showing === '2') {
+        img.src = IMAGES[img.dataset.k1];
+        img.dataset.showing = '1';
+        btn.textContent = 'Detail view';
+      } else {
+        img.src = IMAGES[img.dataset.k2];
+        img.dataset.showing = '2';
+        btn.textContent = 'Full view';
+      }
+    }
+    function openLightbox(src) {
+      const lb = document.getElementById('lightbox');
+      document.getElementById('lightbox-img').src = src;
+      lb.classList.add('open');
     }
   </script>
 </body>
